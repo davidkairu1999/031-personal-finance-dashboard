@@ -1,6 +1,6 @@
 # Verification record
 
-Verification date: **2026-12-02**. These checks use fictional records and isolated local databases. Publication and matching GitHub Actions evidence are pending; local results alone do not establish a published release.
+Verification date: **2026-12-02**. **PASS — local verification and the published application release.** These checks use fictional records and isolated local databases. The public repository and matching successful GitHub Actions run were verified for the application commit recorded below. At this application-release checkpoint, shared portfolio and master index integration were pending; subsequent synchronization is tracked separately in the consolidated batch report.
 
 ## Backend checks
 
@@ -51,8 +51,6 @@ Frontend checks use Node 24.22.3, the npm lockfile, strict TypeScript, Vitest, R
 | Screenshot review | Actual screenshots at all three widths captured and visually reviewed |
 
 V8 coverage includes frontend source files except the entry point, test setup and environment declaration. The 20 formatting tests, eight API-client tests and nine application tests cover decimal bounds/conversion, runtime response rejection, request methods and headers, filter construction, form drafts after failures, confirmed deletion/retry, zero/upsert budgets and chart data tables. Component tests use controlled API responses; actual persistence is tested separately in the browser and installed-package checks. Raw measured coverage is in `frontend/coverage/coverage-summary.json`.
-
-
 The browser harness serves the production React build through the real FastAPI application on `127.0.0.1:8031`, using a newly created temporary SQLite database. The suite contains real transaction CRUD, exact-cent input validation, reload persistence, date/category filtering, chart/table comparisons, budget updates, empty states and recovery after an intentionally failed API request. Core successful workflows do not use mocked API responses. Responsive checks target 375, 768 and 1440 CSS pixels and include keyboard interactions and axe checks.
 
 The seven browser tests passed against the actual backend and database. They comprise transaction CRUD and persisted deletion; half-open filtering/chart-table parity/empty state; zero-budget and unique persisted updates; network recovery; and one responsive/keyboard/accessibility test at each width. The narrow-screen transaction table deliberately scrolls within its own region, without overflowing the document.
@@ -63,7 +61,7 @@ Actual full-page captures are `docs/screenshots/finance-375.png` (375 × 3358), 
 
 Install the pinned environments using the [README](../README.md), then run its complete verification command sequence. `frontend`'s `npm test` includes V8 coverage. Browser installation uses the project-local `.qa/browsers` directory, and `npm run test:e2e` starts its own isolated backend; port 8031 must be available. The installed-wheel verification requires the backend distribution build first.
 
-The CI definition is [`.github/workflows/ci.yml`](../.github/workflows/ci.yml). It runs backend lint, formatting, tests, dependency checks, auditing, packaging, installed-wheel verification, frontend lint/type checking/tests/build/audit, and real full-stack browser tests. A configured workflow is not evidence that a remote run has succeeded.
+The CI definition is [`.github/workflows/ci.yml`](../.github/workflows/ci.yml). The [matching successful application run](https://github.com/davidkairu1999/031-personal-finance-dashboard/actions/runs/46941410423) completed backend lint, formatting, tests, dependency checks, auditing, packaging, installed-wheel verification, frontend lint/type checking/tests/build/audit, and real full-stack browser tests. Its completed run/job result and logs confirm 86 backend tests, 37 frontend tests and seven browser tests, as well as the package and audit checks.
 
 ## Review and evidence boundaries
 
@@ -75,8 +73,10 @@ Audits report known dependency advisories available at execution time. Automated
 
 | Evidence | State |
 | --- | --- |
-| Public repository | Pending |
-| Exact published commit | Pending |
-| Matching successful GitHub Actions run | Pending |
-| Portfolio integration and live verification | Pending batch synchronization |
-| Master index synchronization | Pending batch synchronization |
+| Public repository | [davidkairu1999/031-personal-finance-dashboard](https://github.com/davidkairu1999/031-personal-finance-dashboard), public ownership verified |
+| Verified application commit | [`68f30614905990a9fa452084c0d76e45472614e0`](https://github.com/davidkairu1999/031-personal-finance-dashboard/commit/68f30614905990a9fa452084c0d76e45472614e0) |
+| Matching successful GitHub Actions run | [Full-stack verification, run 46941410423](https://github.com/davidkairu1999/031-personal-finance-dashboard/actions/runs/46941410423) |
+| Portfolio integration and live verification | At this application-release checkpoint: pending; tracked separately in the consolidated batch report |
+| Master index synchronization | At this application-release checkpoint: pending; tracked separately in the consolidated batch report |
+
+All 52 published file blobs at the application checkpoint matched the local files, including the screenshots; the working tree was clean and synchronized at that checkpoint. This documentation update records the already verified application release. See [release checkpoint](release.md) for the distinction between the immutable application commit and the subsequent documentation-only checkpoint.

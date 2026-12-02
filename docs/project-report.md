@@ -4,15 +4,15 @@ Report date: **2026-12-02**. Curriculum: Level 4, Full-Stack Engineering. Produc
 
 ## Delivery status
 
-**PARTIAL — all local verification passed; publication and matching remote CI pending.** This report does not yet claim the Implemented milestone. The original curriculum title and ID remain unchanged. Project 000 is separate from curriculum progress.
+**Implemented — PASS for local verification and the published application release.** At this application-release checkpoint, shared portfolio deployment and master index synchronization were pending; subsequent synchronization is tracked separately in the consolidated batch report. The original curriculum title and ID remain unchanged. Project 000 is separate from curriculum progress, and this project is not marked Completed.
 
 | Release evidence | State |
 | --- | --- |
-| Intended repository | `davidkairu1999/031-personal-finance-dashboard`; publication pending |
-| Exact final published SHA | Pending |
-| Matching successful CI workflow | Pending |
-| Portfolio record/deployment | Pending consolidated batch synchronization |
-| Master index record | Pending consolidated batch synchronization |
+| Public repository | [davidkairu1999/031-personal-finance-dashboard](https://github.com/davidkairu1999/031-personal-finance-dashboard), authorized ownership and public visibility verified |
+| Verified application commit | [`68f30614905990a9fa452084c0d76e45472614e0`](https://github.com/davidkairu1999/031-personal-finance-dashboard/commit/68f30614905990a9fa452084c0d76e45472614e0) |
+| Matching successful CI workflow | [Full-stack verification, run 46941410423](https://github.com/davidkairu1999/031-personal-finance-dashboard/actions/runs/46941410423) |
+| Portfolio record/deployment | At this application-release checkpoint: pending; tracked separately in the consolidated batch report |
+| Master index record | At this application-release checkpoint: pending; tracked separately in the consolidated batch report |
 | Personal documentation review | Pending |
 | Personal code walkthrough | Pending |
 | Independent learner change | Pending; savings goals deliberately unimplemented |
@@ -46,13 +46,13 @@ The source review led to explicit connection closure, immutable ownership inspec
 | Frontend quality/build/audit | `npm ci`, ESLint, strict TypeScript and production build passed; `npm audit` reported zero vulnerabilities |
 | Real full-stack browser tests | Seven tests passed in 7.5 seconds against the actual backend and SQLite database |
 | Responsive/accessibility/screenshot review | No document overflow or page errors; zero configured axe violations; keyboard checks and actual screenshot capture/visual review passed at 375/768/1440px |
-| Published commit and remote CI | Pending |
+| Published application and remote CI | Application commit `68f30614905990a9fa452084c0d76e45472614e0` verified with successful matching run 46941410423; all 52 published file blobs matched local source and screenshots |
 
 Backend negative tests cover invalid money/date types, invalid category relationships, transaction rollback, schema/path safety and mutation request boundaries. Other tests verify exact arithmetic, filter consistency, budget uniqueness, competing budget upserts, zero/empty states and seed behavior. CLI statements remain in the coverage denominator but are not executed by the unit suite; the separate installed-wheel check is additional evidence and does not change the coverage figure. Frontend component tests use controlled API responses and verify runtime validation, forms, recovery and chart tables. See [verification](verification.md) for measured scope and reproduction commands.
 
 ## Demonstration and documentation
 
-[README](../README.md) covers reproducible installation and startup. [Architecture](architecture.md) documents the API and schema. [Learning guide](learning-guide.md) provides source-reading order, prediction/debugging exercises and interview prompts. [Demonstration](demo.md) contains the local walkthrough and verified screenshots. [Verification](verification.md) records actual QA and publication evidence.
+[README](../README.md) covers reproducible installation and startup. [Architecture](architecture.md) documents the API and schema. [Learning guide](learning-guide.md) provides source-reading order, prediction/debugging exercises and interview prompts. [Demonstration](demo.md) contains the local walkthrough and verified screenshots. [Verification](verification.md) records actual QA and publication evidence. The [release checkpoint](release.md) links the verified immutable application revision and CI run.
 
 No public full-stack demonstration is claimed. Actual full-page screenshots were captured and visually reviewed at [375px](screenshots/finance-375.png), [768px](screenshots/finance-768.png) and [1440px](screenshots/finance-1440.png), using the production frontend connected to the local backend.
 
@@ -71,8 +71,8 @@ The reserved independent challenge is to **add configurable savings goals with e
 
 ## Draft résumé evidence
 
-Draft implementation bullet, subject to personal review and final release verification:
+Draft implementation bullet, subject to personal review:
 
 > Built a React/TypeScript and FastAPI finance dashboard with SQLite persistence, exact integer-cent calculations, transactional budgets and runtime API validation; verified 86 backend tests, 37 frontend tests, seven real full-stack browser tests and installed-package restart persistence.
 
-This describes implemented and tested software. It does not claim that the learner independently authored every change or completed the reserved exercise. Publication evidence remains pending until the repository and matching remote workflow are verified.
+This describes implemented, tested and published software. It does not claim that the learner independently authored every change or completed the reserved exercise. The subsequent documentation-only checkpoint's final published SHA will be recorded in the consolidated batch report after that checkpoint is committed, pushed and verified; it is not substituted for the application SHA above.

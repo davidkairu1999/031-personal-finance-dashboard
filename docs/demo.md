@@ -2,6 +2,8 @@
 
 Ledger is a real React/FastAPI/SQLite application. Its backend is not publicly deployed, and GitHub Pages is not used to represent a running Python service. All records below are fictional.
 
+**Implemented; local demonstration verified.** The [public source release](https://github.com/davidkairu1999/031-personal-finance-dashboard/tree/68f30614905990a9fa452084c0d76e45472614e0) has a [matching successful full-stack CI run](https://github.com/davidkairu1999/031-personal-finance-dashboard/actions/runs/46941410423). See the [release checkpoint](release.md). At this application-release checkpoint, portfolio and master index integration were pending; subsequent synchronization is tracked separately in the consolidated batch report.
+
 ## Start the application
 
 Complete the [README installation](../README.md#run-locally), build the frontend, and run from the repository root:
